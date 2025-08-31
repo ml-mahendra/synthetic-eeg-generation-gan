@@ -1,0 +1,6 @@
+Model,Combined Score
+WGAN (Concentrating),0.662362830970329
+Vanilla (Concentrating),0.49616024715029877
+Enhanced VanillaGan (Concentrating),0.3929087828474931
+DCGan (Concentrating),0.38753943257053497
+DualGan (Concentrating),0.2695563188289715
